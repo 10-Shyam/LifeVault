@@ -1,0 +1,1022 @@
+{
+  "users": [
+    {
+      "id": "usr_sim_alex",
+      "name": "Alexander Mercer",
+      "email": "alex@lifevault.com",
+      "password": "alex123",
+      "role": "patient"
+    },
+    {
+      "id": "usr_sim_dr_smith",
+      "name": "Jane Smith",
+      "email": "doctor@lifevault.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "doctorLicense": "NPI-998811"
+    },
+    {
+      "id": "usr_sim_sarah",
+      "name": "Sarah Connor",
+      "email": "sarah@lifevault.com",
+      "password": "sarah123",
+      "role": "patient"
+    },
+    {
+      "id": "usr_sim_john",
+      "name": "John Doe",
+      "email": "john@lifevault.com",
+      "password": "john123",
+      "role": "patient"
+    },
+    {
+      "id": "usr_dtna3il0n",
+      "name": "Nissanth",
+      "email": "nissanth2k6@gmail.com",
+      "password": "12345678",
+      "role": "patient"
+    },
+    {
+      "id": "usr_zgggqyni0",
+      "name": "Davis Gavril T",
+      "email": "davisgavril292006@gmail.com",
+      "password": "Password123",
+      "role": "patient"
+    },
+    {
+      "id": "usr_odv9asv2z",
+      "name": "Jevithesh",
+      "email": "jev0760@gmail.com",
+      "password": "123456",
+      "role": "patient"
+    }
+  ],
+  "vaults": [
+    {
+      "patientId": "usr_sim_alex",
+      "bloodType": "O-Negative",
+      "height": "182 cm",
+      "weight": "78 kg",
+      "organDonor": true,
+      "allergies": [
+        {
+          "name": "Penicillin",
+          "severity": "Severe",
+          "notes": "Anaphylactic reaction, breathing issues"
+        },
+        {
+          "name": "Peanuts",
+          "severity": "Moderate",
+          "notes": "Hives and swelling"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Asthma",
+          "dateDiagnosed": "2018-05-12",
+          "status": "Active"
+        },
+        {
+          "name": "Type 2 Diabetes",
+          "dateDiagnosed": "2022-09-01",
+          "status": "Active"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500mg",
+          "frequency": "Twice daily with meals",
+          "dateStarted": "2022-09-10"
+        },
+        {
+          "name": "Albuterol Inhaler",
+          "dosage": "90 mcg",
+          "frequency": "1-2 puffs as needed for wheezing",
+          "dateStarted": "2018-05-12"
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "Jane Mercer",
+          "relationship": "Spouse",
+          "phone": "+1 (555) 019-2834",
+          "isPrimary": true
+        },
+        {
+          "name": "Robert Mercer",
+          "relationship": "Father",
+          "phone": "+1 (555) 019-5821",
+          "isPrimary": false
+        }
+      ],
+      "documents": [
+        {
+          "id": "doc_sim_01",
+          "name": "2025 Endocrinology Lab Report",
+          "dateUploaded": "2025-10-15",
+          "contentSummary": "HbA1c level: 6.8%. Kidney function normal. Liver enzymes normal."
+        },
+        {
+          "id": "doc_sim_02",
+          "name": "Pulmonary Function Test Result",
+          "dateUploaded": "2024-03-22",
+          "contentSummary": "FEV1/FVC ratio: 78%. Mild obstructive airway disease consistent with stable asthma."
+        }
+      ],
+      "emergencyModeActive": true
+    },
+    {
+      "patientId": "usr_sim_sarah",
+      "bloodType": "A-Positive",
+      "height": "165 cm",
+      "weight": "62 kg",
+      "organDonor": false,
+      "noKnownAllergies": true,
+      "noKnownConditions": false,
+      "allergies": [],
+      "conditions": [
+        {
+          "name": "Hypertension",
+          "dateDiagnosed": "2021-03-15",
+          "status": "Active"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Lisinopril",
+          "dosage": "10mg",
+          "frequency": "Once daily",
+          "dateStarted": "2021-03-20"
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "Kyle Connor",
+          "relationship": "Son",
+          "phone": "+1 (555) 321-9988",
+          "isPrimary": true
+        }
+      ],
+      "documents": [
+        {
+          "id": "doc_sarah_01",
+          "name": "2025 Cardiology Checkup Report",
+          "dateUploaded": "2025-06-10",
+          "contentSummary": "Blood pressure controlled at 128/82 mmHg. Continue current medication. Follow-up in 6 months."
+        }
+      ],
+      "emergencyModeActive": true
+    },
+    {
+      "patientId": "usr_sim_john",
+      "bloodType": "B-Positive",
+      "height": "175 cm",
+      "weight": "82 kg",
+      "organDonor": true,
+      "noKnownAllergies": false,
+      "noKnownConditions": false,
+      "allergies": [
+        {
+          "name": "Sulfa Drugs",
+          "severity": "Severe",
+          "notes": "Severe rash and respiratory difficulty"
+        },
+        {
+          "name": "Shellfish",
+          "severity": "Moderate",
+          "notes": "Swelling and hives"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Coronary Artery Disease",
+          "dateDiagnosed": "2020-11-08",
+          "status": "Active"
+        },
+        {
+          "name": "Hyperlipidemia",
+          "dateDiagnosed": "2019-04-21",
+          "status": "Active"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Aspirin",
+          "dosage": "81mg",
+          "frequency": "Once daily",
+          "dateStarted": "2020-11-10"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "40mg",
+          "frequency": "Once daily at bedtime",
+          "dateStarted": "2019-05-01"
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "Jane Doe",
+          "relationship": "Spouse",
+          "phone": "+1 (555) 874-2201",
+          "isPrimary": true
+        }
+      ],
+      "documents": [
+        {
+          "id": "doc_john_01",
+          "name": "2024 Cardiac Stress Test",
+          "dateUploaded": "2024-09-14",
+          "contentSummary": "No new ischemic changes. EF 55%. Continued stable coronary disease. Maintain current therapy."
+        }
+      ],
+      "emergencyModeActive": true
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "bloodType": "O-Positive",
+      "height": "165cm cm",
+      "weight": "55 lbs",
+      "organDonor": true,
+      "allergies": [],
+      "conditions": [],
+      "medications": [],
+      "emergencyContacts": [
+        {
+          "name": "kavin",
+          "relationship": "friend",
+          "phone": "9876543210",
+          "isPrimary": false
+        },
+        {
+          "name": "gautham",
+          "relationship": "friend",
+          "phone": "9123456780",
+          "isPrimary": true
+        }
+      ],
+      "documents": [],
+      "emergencyModeActive": false,
+      "noKnownAllergies": true,
+      "noKnownConditions": true,
+      "noKnownMedications": true
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "bloodType": "O-Positive",
+      "height": "181 cm",
+      "weight": "57 kg",
+      "organDonor": true,
+      "noKnownAllergies": true,
+      "noKnownConditions": true,
+      "noKnownMedications": true,
+      "allergies": [],
+      "conditions": [],
+      "medications": [],
+      "emergencyContacts": [
+        {
+          "name": "Davis",
+          "relationship": "me",
+          "phone": "9363015224",
+          "isPrimary": false
+        },
+        {
+          "name": "thomas",
+          "relationship": "father",
+          "phone": "979036676",
+          "isPrimary": true
+        }
+      ],
+      "documents": [],
+      "emergencyModeActive": true
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "bloodType": "O-Positive",
+      "height": "5 ft/in",
+      "weight": "59 kg",
+      "organDonor": false,
+      "noKnownAllergies": true,
+      "noKnownConditions": true,
+      "noKnownMedications": true,
+      "allergies": [],
+      "conditions": [],
+      "medications": [],
+      "emergencyContacts": [
+        {
+          "name": "mahesh",
+          "relationship": "mother",
+          "phone": "9876543210",
+          "isPrimary": true
+        }
+      ],
+      "documents": [],
+      "emergencyModeActive": true,
+      "address": "Namakkal"
+    }
+  ],
+  "audits": [
+    {
+      "id": "aud_01",
+      "patientId": "usr_sim_alex",
+      "doctorName": "Alexander Mercer",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Created",
+      "timestamp": "2026-07-14T05:30:00.000Z",
+      "details": "Patient profile successfully initialized on LifeVault."
+    },
+    {
+      "patientId": "usr_sim_alex",
+      "doctorName": "Emergency Responder",
+      "doctorLicense": "Public Scan",
+      "action": "Emergency Level 1 Access",
+      "details": "QR Code scanned. Basic vitals, severe allergies, and emergency contacts retrieved.",
+      "id": "4clw0zqam",
+      "timestamp": "2026-07-14T06:50:23.542Z"
+    },
+    {
+      "patientId": "usr_sim_alex",
+      "doctorName": "Dr. Gregory House",
+      "doctorLicense": "NPI-778844",
+      "action": "Emergency Level 2 Access Unlocked",
+      "details": "Full Medical Vault unlocked by Doctor: Dr. Gregory House (License: NPI-778844). Purpose: Medication Interaction Check",
+      "id": "exxkkslyv",
+      "timestamp": "2026-07-14T06:50:23.579Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "npqyp7vc9",
+      "timestamp": "2026-07-14T07:01:09.119Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "oc0or4uwt",
+      "timestamp": "2026-07-14T08:10:07.463Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "enjfeqsgc",
+      "timestamp": "2026-07-14T08:10:08.480Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "l25akt06w",
+      "timestamp": "2026-07-14T08:19:29.193Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "z4apuzx92",
+      "timestamp": "2026-07-14T08:21:20.492Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "jq58c8bqn",
+      "timestamp": "2026-07-14T08:22:14.777Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "6mv5hfvwz",
+      "timestamp": "2026-07-14T08:22:17.221Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "07d0vybnn",
+      "timestamp": "2026-07-14T08:22:19.255Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "lkh1c3nc9",
+      "timestamp": "2026-07-14T08:22:20.826Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "uewybhlrp",
+      "timestamp": "2026-07-14T08:22:22.840Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "reh92fv21",
+      "timestamp": "2026-07-14T08:22:24.506Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "d1iajlobm",
+      "timestamp": "2026-07-14T08:28:16.595Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "06ld2jcwe",
+      "timestamp": "2026-07-14T08:28:19.409Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "ov0117aqw",
+      "timestamp": "2026-07-14T08:28:22.067Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "pingf84cs",
+      "timestamp": "2026-07-14T08:28:25.081Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "9aivftpir",
+      "timestamp": "2026-07-14T08:28:27.758Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "x0h6gcerr",
+      "timestamp": "2026-07-14T08:28:29.954Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "ztvsxcra1",
+      "timestamp": "2026-07-14T08:28:31.928Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "cz3o16738",
+      "timestamp": "2026-07-14T08:28:34.206Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "hal3f586c",
+      "timestamp": "2026-07-14T08:28:35.803Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "jx3ojiz5l",
+      "timestamp": "2026-07-14T08:28:38.968Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "12ybzflus",
+      "timestamp": "2026-07-14T08:36:48.426Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "yem91tl2h",
+      "timestamp": "2026-07-14T08:42:11.870Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Nissanth",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "fkun1kdyp",
+      "timestamp": "2026-07-14T08:42:41.615Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "1x00yxjq3",
+      "timestamp": "2026-07-14T09:44:39.511Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "xhmlq3vta",
+      "timestamp": "2026-07-14T09:44:45.209Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "86zpyvf2i",
+      "timestamp": "2026-07-14T09:44:54.613Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "mewr53ixh",
+      "timestamp": "2026-07-14T09:44:54.733Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "nm7usg8ko",
+      "timestamp": "2026-07-14T09:45:02.135Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "gjsl5dmvq",
+      "timestamp": "2026-07-14T09:45:06.812Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "dbgaxu9m3",
+      "timestamp": "2026-07-14T09:45:11.793Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "ccyt49d1q",
+      "timestamp": "2026-07-14T09:45:48.582Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Davis Gavril T",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "iwkmboig4",
+      "timestamp": "2026-07-14T09:46:17.399Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Emergency Responder",
+      "doctorLicense": "Direct QR Scan",
+      "action": "Emergency Record Accessed",
+      "details": "Patient QR Code scanned. Entire medical vault decrypted and displayed for instant emergency reference.",
+      "id": "0fmim79ai",
+      "timestamp": "2026-07-14T10:55:44.748Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Emergency Responder",
+      "doctorLicense": "Direct QR Scan",
+      "action": "Emergency Record Accessed",
+      "details": "Patient QR Code scanned. Entire medical vault decrypted and displayed for instant emergency reference.",
+      "id": "41092f76n",
+      "timestamp": "2026-07-14T10:55:45.105Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Emergency Responder",
+      "doctorLicense": "Direct QR Scan",
+      "action": "Emergency Record Accessed",
+      "details": "Patient QR Code scanned. Entire medical vault decrypted and displayed for instant emergency reference.",
+      "id": "wiwujdvcj",
+      "timestamp": "2026-07-14T10:56:43.865Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Emergency Responder",
+      "doctorLicense": "Direct QR Scan",
+      "action": "Emergency Record Accessed",
+      "details": "Patient QR Code scanned. Entire medical vault decrypted and displayed for instant emergency reference.",
+      "id": "pa6pp8cqf",
+      "timestamp": "2026-07-14T10:56:44.130Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "e3c1ush9t",
+      "timestamp": "2026-07-14T11:04:01.818Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "9olubnpqm",
+      "timestamp": "2026-07-14T11:04:01.929Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "e22l43jtr",
+      "timestamp": "2026-07-14T11:06:49.618Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "n2o8vbfr6",
+      "timestamp": "2026-07-14T11:06:49.925Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "2g0q894ik",
+      "timestamp": "2026-07-14T11:07:07.771Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "ch26l97q5",
+      "timestamp": "2026-07-14T11:07:08.032Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "l1p7fnorv",
+      "timestamp": "2026-07-14T11:08:08.269Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient scanned and viewed their own emergency QR code.",
+      "id": "0gw4zl3p9",
+      "timestamp": "2026-07-14T11:08:08.549Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient authenticated and viewed their own emergency QR code.",
+      "id": "b8aqmdurd",
+      "timestamp": "2026-07-14T11:12:33.777Z"
+    },
+    {
+      "patientId": "usr_zgggqyni0",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient authenticated and viewed their own emergency QR code.",
+      "id": "9o6lllth9",
+      "timestamp": "2026-07-14T11:14:03.955Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient authenticated and viewed their own emergency QR code.",
+      "id": "05hxhtd8h",
+      "timestamp": "2026-07-15T03:55:40.393Z"
+    },
+    {
+      "patientId": "usr_sim_sarah",
+      "doctorName": "Jane Smith",
+      "doctorLicense": "NPI-998811",
+      "action": "Emergency Level 2 Access Unlocked",
+      "details": "Full Medical Vault unlocked by Doctor: Jane Smith (License: NPI-998811). Purpose: Routine Clinical Consultation",
+      "id": "l40cqro8t",
+      "timestamp": "2026-07-15T04:47:38.303Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Jane Smith",
+      "doctorLicense": "NPI-998811",
+      "action": "Emergency Level 2 Access Unlocked",
+      "details": "Full Medical Vault unlocked by Doctor: Jane Smith (License: NPI-998811). Purpose: Routine Clinical Consultation",
+      "id": "2caow00wl",
+      "timestamp": "2026-07-15T04:52:34.570Z"
+    },
+    {
+      "patientId": "usr_dtna3il0n",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient authenticated and viewed their own emergency QR code.",
+      "id": "xc6v5ggy2",
+      "timestamp": "2026-07-15T06:17:16.689Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "3l34jal2o",
+      "timestamp": "2026-07-15T06:31:00.355Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "vuaiuxc2w",
+      "timestamp": "2026-07-15T06:31:12.725Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "7for8ywqk",
+      "timestamp": "2026-07-15T06:31:14.155Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "nfr1f7mu3",
+      "timestamp": "2026-07-15T06:31:22.107Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "hctcaigdt",
+      "timestamp": "2026-07-15T06:31:25.034Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "c7t3dzv8h",
+      "timestamp": "2026-07-15T06:31:45.180Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "ry428wq7a",
+      "timestamp": "2026-07-15T06:31:54.492Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "nqjwkgpco",
+      "timestamp": "2026-07-15T06:32:03.449Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "35f1h9vvr",
+      "timestamp": "2026-07-15T06:32:03.927Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "r0v2cytk7",
+      "timestamp": "2026-07-15T06:32:04.230Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "o96k912p8",
+      "timestamp": "2026-07-15T06:32:04.577Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "qw39g854g",
+      "timestamp": "2026-07-15T06:32:04.957Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "0gellcywl",
+      "timestamp": "2026-07-15T06:32:05.140Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "xtuf7v78t",
+      "timestamp": "2026-07-15T06:32:05.269Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "va0hk840k",
+      "timestamp": "2026-07-15T06:32:05.597Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "8jgundczg",
+      "timestamp": "2026-07-15T06:32:44.753Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Patient (Self)",
+      "doctorLicense": "Self-Service",
+      "action": "Emergency Record Previewed",
+      "details": "Patient authenticated and viewed their own emergency QR code.",
+      "id": "4xjdgjp86",
+      "timestamp": "2026-07-15T06:35:10.665Z"
+    },
+    {
+      "patientId": "usr_sim_john",
+      "doctorName": "Jane Smith",
+      "doctorLicense": "NPI-998811",
+      "action": "Emergency Level 2 Access Unlocked",
+      "details": "Full Medical Vault unlocked by Doctor: Jane Smith (License: NPI-998811). Purpose: Routine Clinical Consultation",
+      "id": "2bltvn7yk",
+      "timestamp": "2026-07-15T08:25:03.194Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "1nrkdwkv1",
+      "timestamp": "2026-07-15T08:25:59.159Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "0uoph7ee2",
+      "timestamp": "2026-07-15T08:26:02.896Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "m36f8xgfh",
+      "timestamp": "2026-07-15T08:26:03.804Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "vozv4ehkz",
+      "timestamp": "2026-07-15T08:26:07.477Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "b4q1zm9ap",
+      "timestamp": "2026-07-15T08:26:09.831Z"
+    },
+    {
+      "patientId": "usr_odv9asv2z",
+      "doctorName": "Jevithesh",
+      "doctorLicense": "Self-Service",
+      "action": "Profile Updated",
+      "details": "Patient updated their own medical vault details.",
+      "id": "yj0yu7vrn",
+      "timestamp": "2026-07-15T08:26:17.937Z"
+    }
+  ]
+}
